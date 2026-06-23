@@ -8,7 +8,7 @@ Authentication & User Management
 Report Management
 Admin Dashboard
 AI-Powered Summarization
-Modern UI/UX
+
 - Responsive Bootstrap-based design
 - Clean and intuitive interface
 - Real-time feedback and notifications
