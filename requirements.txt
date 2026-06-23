@@ -1,0 +1,12 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Werkzeug==2.3.7
+reportlab==4.0.4
+Jinja2>=3.0.0
+MarkupSafe>=2.0.0
+click>=8.0.0
+itsdangerous>=2.0.0
+blinker>=1.4.0
+sqlalchemy>=2.0.0
+pytz>=2023.3
+sumy>=0.11.0
